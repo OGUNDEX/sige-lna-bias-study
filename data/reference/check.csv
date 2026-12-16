@@ -1,0 +1,2 @@
+corner,lb_scale,le_scale,lb_nH,le_nH,lc_nH,simulated_dc_mA,s11_dB,s21_dB,nf_dB,example_limits_missed,vbe_V,vce_V,zin_real_ohm,zin_imag_ohm
+hbt_typ,1,1,10.005405371840682,0.3351556552420234,5.293108136301389,0.999901,-11.458906515404696,15.356557675111107,1.1379222491363519,none,0.769895,1.19434,28.9939,2.25087
