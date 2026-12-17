@@ -8,8 +8,7 @@ I investigated this question in a common-emitter low-noise amplifier (LNA). At 1
 
 The most useful result came from allowing a little more current. At **1.1 mA**, an intermediate network passed **27 of 27** sampled variations at 2.4 GHz. The worst gain margin was only **0.0951 dB**.
 
-[Read the illustrated lab guide](docs/LNA_Lab_Guide.pdf) · [Browse the data](data/README.md) · [Inspect the candidate netlist](circuits/candidate.cir) · [Review contributions](PROVENANCE.md)
-
+[Read the illustrated lab guide](docs/LNA_Lab_Guide.pdf) · [Browse the data](data/README.md) · [Inspect the candidate netlist](circuits/candidate.cir)
 ![At 1.1 mA the 25% network has positive worst-case matching and gain margins and passes 27 of 27 cases.](docs/figures/corners.png)
 
 ## What passed?
