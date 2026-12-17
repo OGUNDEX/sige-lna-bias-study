@@ -106,6 +106,6 @@ The 25% network is the only one of ten tested at 1.1 mA to pass the full grid. T
 
 ## Background and credit
 
-I ran and interpreted the Windows experiments using a supplied circuit and an AI-assisted simulation framework. [Provenance](PROVENANCE.md) separates my work, the starting material, code assistance and the IHP models. The research question was informed by [Hassani, Chen and Nikolova (2024)](https://www.mdpi.com/2079-9268/14/1/16). This study evaluates a different circuit and process at a single frequency.
+The research question was informed by [Hassani, Chen and Nikolova (2024)](https://www.mdpi.com/2079-9268/14/1/16). This study evaluates a different circuit and process at a single frequency.
 
 Technical references include the [ngspice manual](https://ngspice.sourceforge.io/docs.html), [IHP HBT library documentation](https://ihp-open-pdk-docs.readthedocs.io/en/latest/contents/device_libraries/hbts.html) and [Keysight noise figure definitions](https://helpfiles.keysight.com/csg/pxivna/Applications/Noise_Figure.htm).
