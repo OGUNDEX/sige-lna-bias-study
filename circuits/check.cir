@@ -1,0 +1,50 @@
+* SG13G2 2.4 GHz CE LNA
+.lib 'models/cornerHBT.lib' hbt_typ
+Vs   src 0 dc 0 ac 1
+Rs   src in 50 noisy=0
+Cblk in g 100p
+Lb   g gb 1.00054053718e-08
+Rlb  gb b 1.00585305640e+01
+Vbb  vb 0 0.7702322041
+Lchb vb b 1u
+XQ0 c b e 0 npn13G2 Nx=10
+XQ1 c b e 0 npn13G2 Nx=10
+Cp   b e 3.00000000000e-13
+Le   e e1 3.35155655242e-10
+Rle  e1 0 3.36935214182e-01
+Vcc  vcc 0 1.2
+Lc   vcc cl 5.29310813630e-09
+Rlc  cl c 5.32121268341e+00
+Cout c out 10p
+Rl   out 0 50 noisy=0
+.temp 27
+.control
+set noaskquit
+set numdgt=12
+op
+let icq = @vcc[i]
+let vcq = v(c) - v(e)
+let vbq = v(b) - v(e)
+echo "RES vce = $&vcq"
+echo "RES vbe = $&vbq"
+echo "RES ic = $&icq"
+ac lin 1 2400000000.0 2400000000.0
+let iin = (v(src) - v(in)) / 50
+let zin = v(in) / iin
+let s21 = 2 * v(out)
+let zr = real(zin)
+let zi = imag(zin)
+let s2r = real(s21)
+let s2i = imag(s21)
+echo "RES zr = $&zr"
+echo "RES zi = $&zi"
+echo "RES s21r = $&s2r"
+echo "RES s21i = $&s2i"
+noise v(out) Vs lin 1 2400000000.0 2400000000.0
+setplot noise1
+let vn = inoise_spectrum
+echo "RES vn = $&vn"
+
+quit
+.endc
+.end

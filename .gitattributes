@@ -1,0 +1,7 @@
+* text=auto
+*.lib -text
+*.csv text eol=lf
+*.py text eol=lf
+*.cir text eol=lf
+*.png binary
+*.pdf binary
